@@ -1,0 +1,146 @@
+/* Estilos generales */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #000000;
+  background-color: #ebebeb;
+}
+
+/* Navegación */
+nav {
+  background-color: #222;
+  padding: 14px 20px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 15px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Secciones */
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #222;
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+/* Foto de perfil */
+.foto-perfil {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 3px solid #222;
+  /* Si no tienes imagen aún, se verá un cuadro vacío */
+}
+
+/* Botón */
+.boton {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 24px;
+  background-color: #222;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.boton:hover {
+  background-color: #444;
+}
+
+/* Tarjetas de servicios */
+.tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.tarjeta {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 24px;
+  width: 240px;
+  text-align: left;
+}
+
+.tarjeta h3 {
+  margin-top: 0;
+}
+
+/* Galería */
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+.item-galeria {
+  width: 200px;
+  text-align: center;
+}
+
+.item-galeria img {
+  width: 200px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  /* Si no tienes imagen, se verá un espacio en blanco */
+}
+
+.item-galeria p {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Contacto */
+#contacto p {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+#contacto a {
+  color: #222;
+}
+
+#contacto a:hover {
+  color: #666;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  font-size: 13px;
+}
